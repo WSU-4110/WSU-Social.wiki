@@ -1,13 +1,13 @@
 Welcome to the WSU-Social wiki!
 
-A term project for CSC 4110/4111 Software Engineering class
+A term project for CSC 4110/4111 Software Engineering class<br>
 
-Written by:
+Written by:<br>
 <li>Griffin Schoenherr</li>
 <li>Ibe Harb</li>
 <li>Brendan Srour</li>
 <li>Hussein Fakih</li>
-
+<br>
 Written with:
 <li>HTML</li>
 <li> Else</li>
