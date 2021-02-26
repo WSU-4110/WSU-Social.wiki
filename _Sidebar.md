@@ -15,3 +15,6 @@
 # Bug Fixes
 *  [Bug Fixes](https://github.com/WSU-4110/WSU-Social/wiki/Bug-Fixes)
 
+# Scrum Updates
+* [Scrum Updates](https://github.com/WSU-4110/WSU-Social/wiki/Scrum-Updates)
+
