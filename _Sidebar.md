@@ -11,7 +11,7 @@
 
 # Sprint Restrospective
 
-* [Sprint 1 Retro] (https://github.com/WSU-4110/WSU-Social/wiki/Sprint-Retrospective-1-02-28-20)
+* [Sprint 1 Retro](https://github.com/WSU-4110/WSU-Social/wiki/Sprint-Retrospective-1-02-28-20)
 
 * Sprint 2 Retro
 
