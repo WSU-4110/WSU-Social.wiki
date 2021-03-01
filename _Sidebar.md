@@ -9,7 +9,7 @@
 
 * [Sprint 3 Plan](https://github.com/WSU-4110/WSU-Social/wiki/Sprint-3-Plan)
 
-# Spring Restrospective
+# Sprint Restrospective
 
 * Sprint 1
 
