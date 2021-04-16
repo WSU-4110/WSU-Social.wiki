@@ -27,6 +27,7 @@
 * [03/07/21](https://github.com/WSU-4110/WSU-Social/wiki/Meeting-Minutes-03-07-21)
 * [03/14/21](https://github.com/WSU-4110/WSU-Social/wiki/Meeting-Minutes-03-14-21)
 * [03/30/21](https://github.com/WSU-4110/WSU-Social/wiki/Meeting-Minutes-03-30-21)
+* [04/06/21](https://github.com/WSU-4110/WSU-Social/wiki/Meeting-Minutes-04-06-21)
 
 # Bug Fixes
 *  [Bug Fixes](https://github.com/WSU-4110/WSU-Social/wiki/Bug-Fixes)
