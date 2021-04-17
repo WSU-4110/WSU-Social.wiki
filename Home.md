@@ -10,4 +10,5 @@ Written by:<br>
 <br>
 Written with:
 <li>HTML</li>
-<li> Else</li>
+<li>CSS</li>
+<li>OOP...?</li>
