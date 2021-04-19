@@ -15,7 +15,7 @@
 
 * [Sprint 2 Retro](https://github.com/WSU-4110/WSU-Social/wiki/Sprint-Retrospective-%232-03-28-21)
 
-* Sprint 3 Retro
+* [Sprint 3 Retro](https://github.com/WSU-4110/WSU-Social/wiki/Sprint-Retrospective-3-04-19-21)
 
 # Meeting Minutes
 * [02/02/21](https://github.com/WSU-4110/WSU-Social/wiki/Meeting-Minutes-2-02-21)
@@ -29,6 +29,7 @@
 * [03/30/21](https://github.com/WSU-4110/WSU-Social/wiki/Meeting-Minutes-03-30-21)
 * [04/06/21](https://github.com/WSU-4110/WSU-Social/wiki/Meeting-Minutes-04-06-21)
 * [04/13/21](https://github.com/WSU-4110/WSU-Social/wiki/Meeting-Minutes-04-13-21)
+* [04/19/21]
 
 # Bug Fixes
 *  [Bug Fixes](https://github.com/WSU-4110/WSU-Social/wiki/Bug-Fixes)
