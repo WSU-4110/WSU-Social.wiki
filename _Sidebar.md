@@ -1,5 +1,7 @@
 # Start Here
 * [Home](https://github.com/WSU-4110/WSU-Social/wiki) 
+* [README.md](https://github.com/WSU-4110/WSU-Social#readme)
+* [Installation.md](https://github.com/WSU-4110/WSU-Social/blob/main/installation.md)
 
 # Sprint Plans
 
@@ -29,7 +31,7 @@
 * [03/30/21](https://github.com/WSU-4110/WSU-Social/wiki/Meeting-Minutes-03-30-21)
 * [04/06/21](https://github.com/WSU-4110/WSU-Social/wiki/Meeting-Minutes-04-06-21)
 * [04/13/21](https://github.com/WSU-4110/WSU-Social/wiki/Meeting-Minutes-04-13-21)
-* [04/19/21]
+* [04/19/21](https://github.com/WSU-4110/WSU-Social/wiki/Meeting-Minutes-04-19-21)
 
 # Bug Fixes
 *  [Bug Fixes](https://github.com/WSU-4110/WSU-Social/wiki/Bug-Fixes)
