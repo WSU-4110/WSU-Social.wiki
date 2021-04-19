@@ -34,6 +34,6 @@
 * [04/19/21](https://github.com/WSU-4110/WSU-Social/wiki/Meeting-Minutes-04-19-21)
 
 # Bug Fixes
-*  [Bug Fixes](https://github.com/WSU-4110/WSU-Social/wiki/Bug-Fixes)
+*  [Bug Fixes](https://github.com/WSU-4110/WSU-Social/blob/main/Bug%20Managment)
 
 
