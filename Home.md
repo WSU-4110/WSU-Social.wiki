@@ -10,5 +10,4 @@ Written by:<br>
 <br>
 Written with:
 <li>Java</li>
-<li>CSS</li>
-<li>OOP...?</li>
+
