@@ -9,6 +9,6 @@ Written by:<br>
 <li>Hussein Fakih</li>
 <br>
 Written with:
-<li>HTML</li>
+<li>Java</li>
 <li>CSS</li>
 <li>OOP...?</li>
